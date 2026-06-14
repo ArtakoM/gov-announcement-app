@@ -1,0 +1,73 @@
+.root {
+  position: relative;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease), background-color var(--duration-fast) var(--ease);
+}
+
+.trigger:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.popover {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  z-index: 20;
+  width: 17rem;
+  padding: var(--space-4);
+  background: var(--bg);
+  border: 0.0625rem solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-overlay);
+}
+
+.hint {
+  margin: calc(-1 * var(--space-1)) 0 0;
+}
+
+.switch {
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  border: 0.0625rem solid var(--border-strong);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  cursor: pointer;
+  padding: 0;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.switchOn {
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
+}
+
+.thumb {
+  position: absolute;
+  top: 50%;
+  left: 0.125rem;
+  transform: translateY(-50%);
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: var(--radius-full);
+  background: var(--bg);
+  transition: left var(--duration-fast) var(--ease);
+}
+
+.switchOn .thumb {
+  left: calc(100% - 1.125rem - 0.125rem);
+  background: var(--on-accent);
+}

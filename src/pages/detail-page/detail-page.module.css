@@ -1,0 +1,25 @@
+.detail {
+  border-top: 0.0625rem solid var(--border-subtle);
+  padding-top: var(--space-5);
+}
+
+.meta {
+  margin-bottom: var(--space-4);
+}
+
+.bookmark {
+  margin-left: auto;
+}
+
+.title {
+  margin-bottom: var(--space-2);
+}
+
+.id {
+  margin-bottom: var(--space-5);
+}
+
+.body {
+  max-width: var(--measure);
+  white-space: pre-line;
+}

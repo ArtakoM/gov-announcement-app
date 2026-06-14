@@ -1,0 +1,41 @@
+.title {
+  margin-bottom: var(--space-6);
+}
+
+.filters {
+  margin-bottom: var(--space-6);
+}
+
+.chip {
+  padding: var(--space-1) var(--space-3);
+  color: var(--text-muted);
+  background: transparent;
+  border: 0.0625rem solid var(--border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease), border-color var(--duration-fast) var(--ease),
+    background-color var(--duration-fast) var(--ease);
+}
+
+.chip:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+.chipActive {
+  color: var(--accent-text);
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.resultsCount {
+  margin-bottom: var(--space-5);
+}
+
+.sentinel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5) 0;
+  color: var(--text-muted);
+}

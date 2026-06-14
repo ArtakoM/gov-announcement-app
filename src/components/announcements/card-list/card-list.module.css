@@ -1,0 +1,13 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  border-top: 0.0625rem solid var(--border-subtle);
+}
+
+.item:last-child {
+  border-bottom: 0.0625rem solid var(--border-subtle);
+}

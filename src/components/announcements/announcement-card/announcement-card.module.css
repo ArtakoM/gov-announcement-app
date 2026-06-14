@@ -1,0 +1,38 @@
+.card {
+  position: relative;
+}
+
+.link {
+  display: block;
+  padding: var(--space-5) var(--space-7) var(--space-5) 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.meta {
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.link:hover .title {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-text);
+  text-underline-offset: 0.1875rem;
+}
+
+.excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bookmark {
+  position: absolute;
+  top: var(--space-5);
+  right: 0;
+}

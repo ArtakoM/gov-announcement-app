@@ -1,0 +1,7 @@
+.block {
+  padding: var(--space-7) 0;
+}
+
+.detail {
+  max-width: var(--measure);
+}

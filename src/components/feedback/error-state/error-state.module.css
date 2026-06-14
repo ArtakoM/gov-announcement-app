@@ -1,0 +1,15 @@
+.retry {
+  display: inline-block;
+  padding: var(--space-2) var(--space-5);
+  color: var(--on-accent);
+  background: var(--accent-solid);
+  border: 0.0625rem solid var(--accent-solid);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+
+.retry:hover {
+  background: var(--accent-solid-hover);
+  border-color: var(--accent-solid-hover);
+}

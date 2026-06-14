@@ -1,0 +1,26 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease), background-color var(--duration-fast) var(--ease);
+}
+
+.button:hover {
+  color: var(--accent-text);
+  background: var(--accent-bg);
+}
+
+.active {
+  color: var(--accent-text);
+}
+
+.active:hover {
+  background: var(--accent-bg);
+}
